@@ -1,0 +1,49 @@
+name: xiaozhi_android_client
+description: 小智AI Android客户端，支持设备配网功能
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 状态管理
+  provider: ^6.1.1
+
+  # 本地存储
+  shared_preferences: ^2.2.2
+
+  # WebSocket
+  web_socket_channel: ^2.4.0
+
+  # HTTP请求
+  http: ^1.1.0
+
+  # 设备信息
+  device_info_plus: ^9.1.2
+
+  # UUID生成
+  uuid: ^4.2.2
+
+  # 国际化
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.18.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+
+  # 如果需要添加资源文件，取消下面的注释
+  # assets:
+  #   - assets/images/
+  #   - assets/audio/
